@@ -1,0 +1,17 @@
+{
+    "name": "node-red-contrib-temp-converter",
+    "version": "1.0.0",
+    "description": "Node-RED node to convert temperatures",
+    "main": "temp-converter.js",
+    "node-red": {
+        "nodes": {
+            "temp-converter": "temp-converter.js"
+        }
+    },
+    "keywords": [
+        "node-red",
+        "temperature"
+    ],
+    "author": "Valkoluv",
+    "license": "MIT"
+}

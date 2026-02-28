@@ -1,0 +1,35 @@
+<script type="text/javascript">
+    RED.nodes.registerType('temp-converter',{
+        category: 'function',
+        color: '#ffaaaa', 
+        defaults: {
+            name: {value:""},
+            unit: {value:"c2f"}
+        },
+        inputs:1,
+        outputs:1,
+        icon: "font-awesome/fa-thermometer-half", 
+        label: function() {
+            return this.name || "temp converter";
+        }
+    });
+</script>
+
+<script data-template-name="temp-converter" type="text/html">
+    <div class="form-row">
+        <label for="node-input-name"><i class="fa fa-tag"></i> Name</label>
+        <input type="text" id="node-input-name" placeholder="Name">
+    </div>
+    <div class="form-row">
+        <label for="node-input-unit"><i class="fa fa-exchange"></i> Mode</label>
+        <select id="node-input-unit">
+            <option value="c2f">Celsius -> Fahrenheit</option>
+            <option value="f2c">Fahrenheit -> Celsius</option>
+        </select>
+    </div>
+</script>
+
+<script data-help-name="temp-converter" type="text/html">
+    <p>Simple node for temperature conversion.</p>
+    <p>Pass a numeric value through <code>msg.payload</code>, select the desired mode in the settings, and the node will return the converted value.</p>
+</script>
